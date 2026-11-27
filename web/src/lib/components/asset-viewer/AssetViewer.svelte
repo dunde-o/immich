@@ -659,7 +659,10 @@
   {/if}
 
   {#if stack && withStacked && !assetViewerManager.isShowEditor && $slideshowState === SlideshowState.None}
-    <div data-testid="stack-slideshow" class="z-10 col-span-4 col-start-1 row-start-3 border-t border-white/10 bg-black">
+    <div
+      data-testid="stack-slideshow"
+      class="z-10 col-span-4 col-start-1 row-start-3 border-t border-white/10 bg-black"
+    >
       <div
         {@attach wheelToHorizontalScroll}
         class="horizontal-scrollbar flex w-full max-w-full flex-row flex-nowrap overflow-x-auto overflow-y-hidden"
